@@ -1,0 +1,39 @@
+TOPRAK — TARIM VE ÇİFTLİK YÖNETİMİ
+Web paketi · 15 Aralık 2026
+Kaynak sürüm: 5ada2f5e84c0d7a35f05cb5d64ccbc015a814eeb
+
+CANLI KULLANIM
+https://trocki59-byte.github.io/toprak-tarim/
+Kurulum rehberi: https://trocki22.com.tr/toprak.html
+
+BİLGİSAYARDA PAKETİ AÇMA
+1. toprak-tarim-main.zip dosyasını indirin ve tamamını bir klasöre çıkarın.
+2. Çıkardığınız klasördeki index.html dosyasını Chrome, Edge veya Firefox ile açın.
+3. CSS ve JavaScript dosyalarını index.html ile aynı klasörde tutun.
+4. Aynı klasör ve aynı tarayıcıyla çalışmaya devam edin. Dosyayı taşımanız veya
+   farklı tarayıcıda açmanız ayrı bir kayıt alanı oluşturabilir.
+5. Tarayıcınız yerel dosyada kayıt saklamaya izin vermiyorsa canlı bağlantıyı kullanın.
+
+TELEFON VE TABLET
+Canlı bağlantıyı tarayıcıda açın. Android Chrome menüsündeki Ana ekrana ekle
+veya iPhone/iPad Safari Paylaş menüsündeki Ana Ekrana Ekle seçeneğiyle
+bir kısayol oluşturabilirsiniz. Menü adları cihazınıza göre değişebilir.
+Bu paket EXE/APK yükleyicisi veya mağaza uygulaması değildir. Telefonda ZIP'i
+açmak yerine canlı bağlantıyı kullanmanız önerilir.
+
+İLK ADIMLAR
+Ayarlar bölümünde çiftlik adını yazın ve dört temadan birini seçin.
+Başlangıç kayıtları örnektir. Kendi tarla, sera ve hayvan gruplarınızı ekleyin.
+Stok ve gelir-gider kayıtlarını girin. Görevlerin yanındaki daireye basarak
+tamamlayın. Sulama ekranı manuel iş planıdır; vana veya pompa çalıştırmaz.
+Hava durumu, sensör göstergeleri ve parsel çizimi örnektir.
+
+KAYITLAR VE YEDEKLEME
+Veriler yalnızca kullandığınız cihazın tarayıcısında saklanır.
+Hesap, sunucu, bulut yedekleme veya cihazlar arası eşitleme yoktur.
+Canlı site ile indirdiğiniz dosya farklı kayıt alanları kullanır.
+Tarayıcı verilerini silmek kayıtları silebilir. Gizli sekme kullanmayın.
+Dışa aktar veya Ayarlar > Çiftlik verilerini yedekle ile JSON kopyasını indirin.
+JSON içe aktarma bu sürümde bulunmaz; yedek dosyası otomatik geri yüklenemez.
+Web fontu internetten yüklenir; internetsizken sistem yazı tipi kullanılır.
+
